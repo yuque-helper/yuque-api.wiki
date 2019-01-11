@@ -1,1 +1,1 @@
-- API 文档
+- [API文档](https://github.com/yuque-helper/yuque-api/wiki/API%E6%96%87%E6%A1%A3)
